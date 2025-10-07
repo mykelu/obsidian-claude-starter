@@ -17,7 +17,7 @@ Perfect for high-agency individuals who want structured flexibility in their kno
 
 1. **Download or clone this repository**
    ```bash
-   git clone https://github.com/[your-username]/obsidian-productivity-template.git
+   git clone https://github.com/kmikeym/obsidian-claude-starter.git
    ```
 
 2. **Open in Obsidian**
