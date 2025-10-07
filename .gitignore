@@ -1,0 +1,10 @@
+# Obsidian user-specific files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/hotkeys.json
+
+# macOS
+.DS_Store
+
+# Trash
+.trash/
