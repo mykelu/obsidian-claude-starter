@@ -1,7 +1,7 @@
 # Obsidian Productivity Template
 
 A structured Obsidian vault template for knowledge management, daily planning, and high-agency execution with AI assistance.
-Video Intro: https://www.youtube.com/watch?v=1U32hZYxfcY
+Video Intro: https://www.youtube.com/watch?v=UEDExqmQ15A
 
 ## 🎯 What Is This?
 
